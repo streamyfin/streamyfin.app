@@ -4,7 +4,7 @@ const platforms = ["iPhone", "iPad", "Apple TV", "Android"];
 
 export function DownloadSection() {
   return (
-    <section className="flex flex-col items-center px-4 py-16 mb-8 text-center">
+    <section id="download" className="flex flex-col items-center px-4 py-16 mb-8 text-center">
       <p className="max-w-2xl text-2xl font-bold text-balance">
         A modern Jellyfin client with support for downloads, Live TV, skip
         intro & credits, trickplay images and more!
