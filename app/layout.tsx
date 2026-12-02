@@ -13,6 +13,7 @@ const geistMono = localFont({
   src: "./fonts/GeistMonoVF.woff",
   variable: "--font-geist-mono",
   weight: "100 900",
+   preload: false,
 });
 
 const title = "Streamyfin | Your Modern Jellyfin Client";
