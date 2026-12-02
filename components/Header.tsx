@@ -26,15 +26,21 @@ const socialLinks = [
 ];
 
 export function Header() {
+  const isDecember = new Date().getMonth() === 11;
+
   return (
     <header className="relative z-10 flex items-center justify-between gap-2 p-4 lg:px-8 lg:py-6">
       <div className="flex items-center gap-2 lg:gap-4">
         <Image
-          src="/assets/images/icon_new_withoutBackground.png"
+          src={
+            isDecember
+              ? "/assets/images/icon_christmas.png"
+              : "/assets/images/icon_new_withoutBackground.png"
+          }
           width={40}
           height={40}
           alt=""
-          className="shrink-0"
+          className="shrink-0 object-contain"
         />
         <h1 className="text-2xl font-bold">Streamyfin</h1>
       </div>

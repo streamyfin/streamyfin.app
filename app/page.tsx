@@ -6,6 +6,10 @@ import { DownloadSection } from "@/components/DownloadSection";
 import { Footer } from "@/components/Footer";
 import SnowfallComponent from "@/components/Snowfall";
 
+// Render on every request so the December check uses the current date,
+// not the date of the last build.
+export const dynamic = "force-dynamic";
+
 export default function Home() {
   // Auto-enable snowfall during December for festive season
   const currentMonth = new Date().getMonth();
