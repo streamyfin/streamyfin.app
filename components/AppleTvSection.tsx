@@ -7,7 +7,7 @@ export function AppleTvSection() {
       id="apple-tv"
       className="flex scroll-mt-8 flex-col items-center px-4 py-16 text-center"
     >
-      <p className="text-sm font-semibold uppercase tracking-widest text-primary">
+      <p className="text-sm font-semibold uppercase tracking-widest text-[hsl(271_81%_66%)]">
         New
       </p>
       <h2 className="mt-2 text-3xl font-bold lg:text-4xl">
