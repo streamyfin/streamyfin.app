@@ -30,6 +30,13 @@ export function Footer() {
           </a>
           <span aria-hidden="true" className="text-gray-600">·</span>
           <a
+            href="https://github.com/streamyfin/.github/tree/main/brand"
+            className="hover:text-white transition-colors"
+          >
+            Brand
+          </a>
+          <span aria-hidden="true" className="text-gray-600">·</span>
+          <a
             href="mailto:developer@streamyfin.app"
             className="hover:text-white transition-colors"
           >

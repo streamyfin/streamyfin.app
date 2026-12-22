@@ -17,10 +17,10 @@ const geistMono = localFont({
   preload: false,
 });
 
-const title = "Streamyfin | Your Modern Jellyfin Client";
+const title = "Streamyfin | Your Jellyfin, on every screen";
 
 const description =
-  "A free, open-source Jellyfin client for iPhone, iPad, Apple TV and Android, built and maintained by the community.";
+  "A free and open source Jellyfin client for iPhone, iPad, Android, Apple TV and Android TV. Stream from your own server, or download and watch offline.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://streamyfin.app"),
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title,
     description,
   },
