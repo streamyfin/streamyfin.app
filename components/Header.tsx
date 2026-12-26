@@ -1,5 +1,23 @@
 import Image from "next/image";
 import Link from "next/link";
+import { isWinterSeason } from "@/lib/season";
+
+const logo = {
+  src: "/assets/images/streamyfin-horizontal--color-on-dark.svg",
+  width: 1868,
+  height: 415,
+  className: "h-9 lg:h-10",
+};
+
+// The hat sticks out above and to the left of the triangle. The negative margins
+// keep the triangle and the name exactly where the normal logo puts them.
+const winterLogo = {
+  src: "/assets/images/streamyfin-horizontal--winter-on-dark.svg",
+  width: 1928,
+  height: 545,
+  className:
+    "-mt-[11.3px] -ml-[5.2px] h-[47.3px] lg:-mt-[12.5px] lg:-ml-[5.8px] lg:h-[52.5px]",
+};
 
 const socialLinks = [
   {
@@ -26,24 +44,18 @@ const socialLinks = [
 ];
 
 export function Header() {
-  const isDecember = new Date().getMonth() === 11;
+  const { className, ...image } = isWinterSeason() ? winterLogo : logo;
 
   return (
     <header className="relative z-10 flex items-center justify-between gap-2 p-4 lg:px-8 lg:py-6">
-      <div className="flex items-center gap-2 lg:gap-4">
+      <h1 className="shrink-0">
         <Image
-          src={
-            isDecember
-              ? "/assets/images/icon_christmas.png"
-              : "/assets/images/icon_new_withoutBackground.png"
-          }
-          width={40}
-          height={40}
-          alt=""
-          className="shrink-0 object-contain"
+          {...image}
+          alt="Streamyfin"
+          loading="eager"
+          className={`w-auto max-w-none ${className}`}
         />
-        <h1 className="text-2xl font-bold">Streamyfin</h1>
-      </div>
+      </h1>
 
       <nav
         aria-label="Community links"
