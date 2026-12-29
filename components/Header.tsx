@@ -61,10 +61,10 @@ export function Header() {
         aria-label="Header links"
         className="flex shrink-0 items-center gap-1 sm:gap-4 lg:gap-8"
       >
-        {/* No room next to the logo on the narrowest phones: the footer has it too. */}
+        {/* Too tight next to the logo below 375px: the footer has it too. */}
         <a
           href="https://docs.streamyfin.app"
-          className="flex h-8 items-center rounded-md px-1 text-sm font-medium opacity-80 transition-opacity hover:opacity-100 focus-visible:opacity-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-current motion-reduce:transition-none max-[359px]:hidden lg:h-10 lg:text-lg"
+          className="mr-2 flex h-7 items-center rounded-full border border-white/20 bg-white/5 px-2 text-xs font-medium opacity-80 transition hover:bg-white/10 hover:opacity-100 focus-visible:opacity-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-current motion-reduce:transition-none max-[375px]:hidden sm:h-8 sm:px-3 sm:text-sm lg:h-10 lg:px-5 lg:text-base"
         >
           Docs
         </a>
