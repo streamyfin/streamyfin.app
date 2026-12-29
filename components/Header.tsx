@@ -19,7 +19,16 @@ const winterLogo = {
     "-mt-[11.3px] -ml-[5.2px] h-[47.3px] lg:-mt-[12.5px] lg:-ml-[5.8px] lg:h-[52.5px]",
 };
 
-const socialLinks = [
+const headerLinks = [
+  {
+    name: "Docs",
+    label: "Streamyfin documentation",
+    href: "https://docs.streamyfin.app",
+    size: "size-[27px] lg:size-9",
+    // No room for a fourth icon on the narrowest phones: the footer has it too.
+    className: "max-[360px]:hidden",
+    path: "M11.25 4.533A9.707 9.707 0 0 0 6 3a9.735 9.735 0 0 0-3.25.555.75.75 0 0 0-.5.707v14.25a.75.75 0 0 0 1 .707A8.237 8.237 0 0 1 6 18.75c1.995 0 3.823.707 5.25 1.886V4.533ZM12.75 20.636A8.214 8.214 0 0 1 18 18.75c.966 0 1.89.166 2.75.47a.75.75 0 0 0 1-.708V4.262a.75.75 0 0 0-.5-.707A9.735 9.735 0 0 0 18 3a9.707 9.707 0 0 0-5.25 1.533v16.103Z",
+  },
   {
     name: "Discord",
     label: "Streamyfin on Discord",
@@ -61,19 +70,13 @@ export function Header() {
         aria-label="Header links"
         className="flex shrink-0 items-center gap-1 sm:gap-4 lg:gap-8"
       >
-        {/* Too tight next to the logo below 375px: the footer has it too. */}
-        <a
-          href="https://docs.streamyfin.app"
-          className="mr-2 flex h-7 items-center rounded-full border border-white/20 bg-white/5 px-2 text-xs font-medium opacity-80 transition hover:bg-white/10 hover:opacity-100 focus-visible:opacity-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-current motion-reduce:transition-none max-[375px]:hidden sm:h-8 sm:px-3 sm:text-sm lg:h-10 lg:px-5 lg:text-base"
-        >
-          Docs
-        </a>
-        {socialLinks.map(({ name, label, href, size, path }) => (
+        {headerLinks.map(({ name, label, href, size, path, className = "" }) => (
           <Link
             key={name}
             href={href}
             aria-label={label}
-            className="flex size-8 items-center justify-center rounded-md opacity-80 transition-opacity hover:opacity-100 focus-visible:opacity-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-current motion-reduce:transition-none lg:size-10"
+            title={label}
+            className={`flex size-8 items-center justify-center rounded-md opacity-80 transition-opacity hover:opacity-100 focus-visible:opacity-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-current motion-reduce:transition-none lg:size-10 ${className}`}
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
