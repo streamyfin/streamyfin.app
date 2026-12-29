@@ -58,9 +58,16 @@ export function Header() {
       </h1>
 
       <nav
-        aria-label="Community links"
+        aria-label="Header links"
         className="flex shrink-0 items-center gap-1 sm:gap-4 lg:gap-8"
       >
+        {/* No room next to the logo on the narrowest phones: the footer has it too. */}
+        <a
+          href="https://docs.streamyfin.app"
+          className="flex h-8 items-center rounded-md px-1 text-sm font-medium opacity-80 transition-opacity hover:opacity-100 focus-visible:opacity-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-current motion-reduce:transition-none max-[359px]:hidden lg:h-10 lg:text-lg"
+        >
+          Docs
+        </a>
         {socialLinks.map(({ name, label, href, size, path }) => (
           <Link
             key={name}
