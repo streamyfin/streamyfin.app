@@ -9,7 +9,7 @@ export function Footer() {
           className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2"
         >
           <a
-            href="https://docs.streamyfin.app"
+            href="https://streamyfin.github.io/streamyfin-documentation/"
             className="hover:text-white transition-colors"
           >
             Docs

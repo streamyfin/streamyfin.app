@@ -23,7 +23,7 @@ const headerLinks = [
   {
     name: "Docs",
     label: "Streamyfin documentation",
-    href: "https://docs.streamyfin.app",
+    href: "https://streamyfin.github.io/streamyfin-documentation/",
     size: "size-[27px] lg:size-9",
     // No room for a fourth icon on the narrowest phones: the footer has it too.
     className: "max-[360px]:hidden",
