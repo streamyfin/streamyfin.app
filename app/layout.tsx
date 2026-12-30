@@ -17,7 +17,7 @@ const geistMono = localFont({
   preload: false,
 });
 
-const title = "Streamyfin | Your Jellyfin, on every screen";
+const title = "Streamyfin | A free and open source Jellyfin client";
 
 const description =
   "A free and open source Jellyfin client for iPhone, iPad, Android, Apple TV and Android TV. Stream from your own server, or download and watch offline.";
