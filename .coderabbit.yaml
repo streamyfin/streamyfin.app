@@ -9,11 +9,10 @@ early_access: true
 reviews:
   profile: assertive
 
-  # Approve once the latest commit is reviewed and every thread is resolved.
-  # Do not add request_changes_workflow: it is the old name of this setting, and
-  # two different values turn approvals off.
+  # Never approve: main needs one approval, and it has to come from a person.
+  # Do not add request_changes_workflow: it is the old name of this setting.
   auto_approvals:
-    enabled: true
+    enabled: false
 
   auto_review:
     # Pull requests open as drafts here, so the findings come before they are ready.
